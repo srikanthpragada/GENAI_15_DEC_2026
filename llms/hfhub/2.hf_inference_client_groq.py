@@ -3,7 +3,7 @@ from huggingface_hub import InferenceClient
 import keys 
 
 client = InferenceClient(provider="groq",
-                         api_key=keys.GROQ_API_KEY,
+                         api_key=keys.HUGGINGFACE_KEY,
                          model="openai/gpt-oss-20b")
 
 messages = [

@@ -16,6 +16,9 @@ result = asr(audio_path, return_timestamps=True)
 # Print the transcription
 print("Transcription:\n", result["text"], "\n\n")
 
+#exit(0)
+
+
 context = result["text"]
 
 ner = pipeline("ner", model="dslim/bert-base-NER")
