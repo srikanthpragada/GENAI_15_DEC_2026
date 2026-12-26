@@ -14,6 +14,6 @@ prompt = st.text_input("Enter your prompt", "")
 if len(prompt) > 0:
     response = model.invoke([SystemMessage(content="Give one line answer"),
                              HumanMessage(content = prompt)])
-    st.write(response.content, unsafe_allow_html=True)
+    st.write(response.content[0]["text"], unsafe_allow_html=True)
 
         
