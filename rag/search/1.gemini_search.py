@@ -8,7 +8,7 @@ from langchain_core.documents import Document
 embeddings_model = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
 
 docs = [
-    Document(page_content="AI is transforming the world."),
+    Document(page_content="RealMadrid is a wonderful club"),
     Document(page_content="Machine learning enables data-driven predictions."),
     Document(page_content="Deep learning uses neural networks."),
     Document(page_content="AWS is cloud platform"),
@@ -18,7 +18,7 @@ docs = [
 vectorstore = FAISS.from_documents(docs, embeddings_model)
 
 query = "Neural networks"
-results = vectorstore.similarity_search(query, k=2)
+results = vectorstore.similarity_search(query, k=3)
 
 
 for i, doc in enumerate(results, start=1):
